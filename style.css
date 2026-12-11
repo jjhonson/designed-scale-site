@@ -48,27 +48,16 @@ header{
   height:82px; display:flex; align-items:center; justify-content:space-between; gap:32px
 }
 .brand{
-  display:flex;align-items:center;gap:15px;
-  font-size:.82rem;white-space:nowrap
+  display:flex;align-items:center;gap:9px;
+  font-size:.92rem;white-space:nowrap
 }
 .brand:hover{color:var(--ink)}
 .brand-mark{
-  width:34px;height:34px;position:relative;display:inline-block;flex:0 0 34px
-}
-.brand-mark:before{
-  content:"";position:absolute;left:1px;bottom:1px;width:22px;height:22px;
-  background:var(--green)
-}
-.brand-mark:after{
-  content:"";position:absolute;right:1px;top:1px;width:20px;height:20px;
-  border:2px solid #17211D;background:transparent
-}
-.brand-mark i{
-  position:absolute;left:15px;top:15px;width:10px;height:10px;
-  background:var(--ochre);display:block;z-index:2
+  display:block;width:33px;height:33px;flex:0 0 33px;
+  background:url("assets/designed-scale-mark.svg") center / contain no-repeat
 }
 .brand-wordmark{
-  font-weight:650;letter-spacing:.18em;color:#17211D;line-height:1
+  font-weight:700;letter-spacing:.085em;color:#17211D;line-height:1
 }
 .nav{display:flex;align-items:center;gap:27px;font-size:.88rem}
 .nav a{padding:7px 0;border-bottom:1px solid transparent}
@@ -230,11 +219,8 @@ footer{padding:34px 0 42px}
   .footer-inner{flex-direction:column;align-items:flex-start}
 }
 @media (max-width:680px){
-  .brand{gap:12px;font-size:.75rem}
-  .brand-mark{width:30px;height:30px;flex-basis:30px}
-  .brand-mark:before{width:20px;height:20px}
-  .brand-mark:after{width:18px;height:18px}
-  .brand-mark i{left:13px;top:13px;width:9px;height:9px}
+  .brand{font-size:.86rem}
+  .brand-mark{width:29px;height:29px;flex-basis:29px}
 }
 
 @media (max-width:980px){
@@ -335,17 +321,24 @@ footer{padding:34px 0 42px}
 .intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.8rem; }
 .home-link { color: var(--green); font-weight: 650; text-decoration: underline; text-underline-offset: .3em; text-decoration-thickness: 1px; }
 .home-link:hover { text-decoration-thickness: 2px; }
-.featured-work { position: relative; isolation: isolate; overflow: hidden; padding: clamp(1.8rem, 3vw, 3rem); background: var(--green); color: var(--paper); }
-.featured-work .eyebrow, .home-situation .eyebrow { margin: 0; }
-.featured-work .eyebrow { color: #eedab5; }
-.feature-mark { position: relative; height: 5.4rem; margin-block: 1.5rem; width: 7.2rem; }
-.feature-mark i, .feature-mark b { position: absolute; width: 4.6rem; height: 3.75rem; }
-.feature-mark i { left: 0; bottom: 0; background: #759883; }
-.feature-mark b { top: 0; right: 0; border: 2px solid #e4c184; }
-.feature-mark b::after { content: ''; position: absolute; bottom: -2px; left: -2px; width: 2rem; height: 2.15rem; background: #e4c184; }
-.featured-work h2 { font-size: clamp(2rem, 3vw, 3.25rem); line-height: 1.04; }
-.featured-work .feature-copy p { color: #e3e7de; margin: 1rem 0 1.45rem; }
-.featured-work .home-link, .home-engage .home-link { color: var(--paper); }
+.featured-work {
+  --feature-ink: #362820;
+  padding: clamp(1.8rem, 3vw, 3rem);
+  background: #ffdbbf;
+  color: var(--feature-ink);
+}
+.featured-work .eyebrow { margin: 0; color: #744028; }
+.feature-sketch { display: block; width: 11.5rem; height: auto; margin: 1.1rem 0 1.35rem; }
+.featured-work h2 {
+  font-family: inherit;
+  font-weight: 600;
+  font-size: clamp(1.8rem, 2.65vw, 2.75rem);
+  letter-spacing: -.045em;
+  line-height: 1.1;
+}
+.featured-work .feature-copy p { color: #503e33; margin: 1rem 0 1.45rem; }
+.featured-work .home-link { color: var(--feature-ink); text-decoration-color: #ad4b27; }
+.home-engage .home-link { color: var(--paper); }
 .home-situations { padding-block: clamp(3rem, 5vw, 5rem); scroll-margin-top: 5rem; }
 .home-situations h2, .home-engage h2, .home-contact h2 { font-size: clamp(2.45rem, 4.4vw, 4.4rem); }
 .home-situations h2 { margin-bottom: 2rem; }
@@ -368,8 +361,8 @@ footer{padding:34px 0 42px}
   .home-intro { gap: 2.5rem; }
   .intro-copy h1 { font-size: clamp(3.2rem, 10vw, 5.4rem); }
   .featured-work { padding: 1.65rem; }
-  .feature-mark { position: absolute; top: 1.2rem; right: 1.5rem; transform: scale(.42); transform-origin: top right; margin: 0; }
-  .featured-work h2 { margin-top: 2rem; max-width: 24ch; }
+  .feature-sketch { width: 8.75rem; margin-block: .85rem 1.15rem; }
+  .featured-work h2 { max-width: 24ch; }
   .home-situation { gap: 1rem; }
   .home-engage-grid { gap: 2rem; }
   .home-contact { align-items: flex-start; flex-direction: column; }
