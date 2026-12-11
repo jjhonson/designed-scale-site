@@ -13,10 +13,75 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://designedscale.com/">
 <meta property="og:site_name" content="Designed Scale">
-</head>
+<meta name="robots" content="noindex"><style>:root {
+  --paper: #F8F8F3;
+  --ink: #192522;
+  --green: #20483E;
+  --panel: #D9EB82;
+  --panelInk: #20362C;
+  --secondary: #394B37;
+  --accent: #146655;
+  --band: #1C3932;
+  --bandInk: #F4F6E8;
+  --tile: #25917B;
+  --window: #FBFCEB;
+  --sketch-line: #284739;
+}
+:root[data-palette="petrol"] {
+  --paper: #FAF7EF;
+  --ink: #1D2828;
+  --green: #14575A;
+  --panel: #14575A;
+  --panelInk: #FAF9EE;
+  --secondary: #DEECE4;
+  --accent: #F3C252;
+  --band: #EBC55B;
+  --bandInk: #2C2B20;
+  --tile: #F6C64A;
+  --window: #DBEEE7;
+  --sketch-line: #344A44;
+}
+:root[data-palette="plum"] {
+  --paper: #F9F7F4;
+  --ink: #2D2832;
+  --green: #513553;
+  --panel: #DED1F1;
+  --panelInk: #35283F;
+  --secondary: #50405A;
+  --accent: #665082;
+  --band: #513553;
+  --bandInk: #FAF5FF;
+  --tile: #9ED5AF;
+  --window: #F5EFFB;
+  --sketch-line: #513E5F;
+}
+header { background: var(--paper); }
+.palette-controls { border: 0; margin: 0; padding: .5rem 1rem; display: flex; flex-wrap: wrap; justify-content: center; align-items:center; gap: .3rem; background: #fff; color: #292d29; border-bottom:1px solid #d7d9d5; font: 500 .82rem/1.2 system-ui,sans-serif; }
+.palette-controls legend {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.palette-controls label {position:relative; cursor:pointer; display:inline-flex; align-items:center; gap:.4rem; padding:.55rem .75rem; border:1px solid transparent; border-radius:6px;}
+.palette-controls input {position:absolute;opacity:0;width:1px;height:1px;}
+.palette-controls label:has(:checked) {border-color:#424942;background:#f6f6f3;}
+.palette-controls label:focus-within {outline:2px solid #294fc5;outline-offset:2px;}
+.palette-controls .swatch {width:.95rem;height:.95rem;background:linear-gradient(135deg,var(--sample) 52%,var(--other) 52%);border-radius:50%;border:1px solid #0002;}
+.featured-work {background:var(--panel);color:var(--panelInk)}
+.featured-work .eyebrow, .featured-work .feature-copy p {color:var(--secondary)}
+.featured-work .home-link {color:var(--panelInk);text-decoration-color:var(--accent)}
+.home-engage {background:var(--band);color:var(--bandInk)}
+.home-formats p,.home-engage .home-link {color:var(--bandInk)}
+.home-formats>div+div {border-color:color-mix(in srgb,var(--bandInk) 38%,transparent)}
+.home-link {text-decoration-color:var(--green)}
+.home-situation {border-top-color:color-mix(in srgb,var(--green) 30%,var(--paper))}
+.btn.primary:hover {background:var(--ink)}
+@media(max-width:520px){.palette-controls{padding:.4rem .25rem;gap:.1rem}.palette-controls label{font-size:.75rem;padding:.5rem .36rem}}
+</style></head>
 <body>
 
 <header>
+<fieldset class="palette-controls"><legend>Compare homepage palettes</legend>
+<label style="--sample:#D9EB82;--other:#20483E"><input type="radio" name="palette" value="citron" checked><span aria-hidden="true" class="swatch"></span>Ink &amp; citron</label>
+<label style="--sample:#14575A;--other:#F6C64A"><input type="radio" name="palette" value="petrol"><span aria-hidden="true" class="swatch"></span>Petrol &amp; saffron</label>
+<label style="--sample:#DED1F1;--other:#513553"><input type="radio" name="palette" value="plum"><span aria-hidden="true" class="swatch"></span>Plum &amp; lilac</label>
+</fieldset>
   <div class="container header-inner">
     <a class="brand" href="index.html" aria-label="Designed Scale home">
       <span class="brand-mark" aria-hidden="true"><i></i></span>
@@ -41,16 +106,16 @@
       <p class="eyebrow">Selected work</p>
       <svg class="feature-sketch" viewBox="0 0 174 82" aria-hidden="true" focusable="false">
         <g transform="rotate(-5 56 41)">
-          <rect x="6" y="10" width="91" height="60" rx="5" fill="#f6f9ff" stroke="#374263" stroke-width="1.6"/>
-          <path d="M6 24h91" fill="none" stroke="#374263" stroke-width="1.4"/>
-          <g fill="#374263"><circle cx="15" cy="17" r="1.6"/><circle cx="21" cy="17" r="1.6"/><circle cx="27" cy="17" r="1.6"/></g>
-          <rect x="25" y="34" width="25" height="24" rx="2" fill="none" stroke="#77829e" stroke-dasharray="3 3"/>
+          <rect x="6" y="10" width="91" height="60" rx="5" fill="var(--window)" stroke="var(--sketch-line)" stroke-width="1.6"/>
+          <path d="M6 24h91" fill="none" stroke="var(--sketch-line)" stroke-width="1.4"/>
+          <g fill="var(--sketch-line)"><circle cx="15" cy="17" r="1.6"/><circle cx="21" cy="17" r="1.6"/><circle cx="27" cy="17" r="1.6"/></g>
+          <rect x="25" y="34" width="25" height="24" rx="2" fill="none" stroke="var(--sketch-line)" stroke-dasharray="3 3"/>
         </g>
-        <path d="M53 48c17-12 24 16 44 8 9-4 12-14 22-17" fill="none" stroke="#607196" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 4"/>
+        <path d="M53 48c17-12 24 16 44 8 9-4 12-14 22-17" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 4"/>
         <g transform="rotate(8 131 33)">
-          <rect x="117" y="19" width="28" height="28" rx="2" fill="#b8df64" stroke="#374263" stroke-width="1.6"/>
+          <rect x="117" y="19" width="28" height="28" rx="2" fill="var(--tile)" stroke="var(--sketch-line)" stroke-width="1.6"/>
         </g>
-        <path d="m137 39 19 10-9 2-4 8z" fill="#364e97" stroke="#f6f9ff" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="m137 39 19 10-9 2-4 8z" fill="var(--panelInk)" stroke="var(--window)" stroke-width="1.4" stroke-linejoin="round"/>
       </svg>
       <div class="feature-copy">
         <h2 id="feature-title">When customers see a different product than you do</h2>
@@ -102,6 +167,22 @@
   </div>
 </footer>
 <script src="site.js"></script>
+<script>
+  const controls = document.querySelector('.palette-controls');
+  function displayPalette() {
+    const key = new URLSearchParams(location.search).get('palette');
+    const active = Array.from(controls.elements).find(input => input.value === key) || controls.querySelector('input');
+    active.checked = true;
+    document.documentElement.dataset.palette = active.value;
+  }
+  controls.addEventListener('change', event => {
+    const url = new URL(location.href);
+    url.searchParams.set('palette', event.target.value);
+    history.replaceState(null, '', url);
+    displayPalette();
+  });
+  displayPalette();
+</script>
 
 </body>
 </html>
