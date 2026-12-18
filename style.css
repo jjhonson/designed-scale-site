@@ -68,7 +68,7 @@ header{
 .brand-wordmark{
   font-weight:700;letter-spacing:.085em;color:#17211D;line-height:1
 }
-.nav{display:flex;align-items:center;gap:27px;font-size:.88rem}
+.nav{display:flex;align-items:center;gap:clamp(14px,1.8vw,27px);font-size:.88rem}
 .nav a{padding:7px 0;border-bottom:1px solid transparent}
 .nav a.active{border-color:var(--green);color:var(--green)}
 .nav .contact-link{border:1px solid var(--ink);padding:10px 15px}
@@ -202,8 +202,10 @@ footer{padding:34px 0 42px}
   padding:24px;
 }
 .diagram-title{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:var(--green);margin-bottom:17px}
-@media (max-width: 980px){
+@media (max-width: 1120px){
   .nav{display:none}.menu-btn{display:block}
+}
+@media (max-width: 980px){
   .hero-grid,.section-head,.pov-wrap,.about-strip,.cta-inner,.page-hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
   .hero-note{border-left:0;border-top:1px solid var(--line);padding:26px 0 0}
   .engagements,.principles{grid-template-columns:1fr 1fr}
