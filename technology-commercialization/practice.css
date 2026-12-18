@@ -1,0 +1,53 @@
+.practice-intro {padding:clamp(3rem,6vw,6rem) 0 3rem}
+.practice h1 {font-size:clamp(2.35rem,5.9vw,5.6rem);max-width:24ch;line-height:1.02;letter-spacing:-.045em;text-wrap:balance}
+.practice h1 em {color:var(--green);font-style:normal}
+.practice-intro p {max-width:67ch;font-size:clamp(1.1rem,1.5vw,1.32rem);margin:1.5rem 0 0}
+.optics {margin:0;text-align:center;color:var(--green);border-block:1px solid var(--line);padding:3rem 0}
+.stages {display:grid;grid-template-columns:44fr 52fr 48fr}
+.stage {display:flex;flex-direction:column;min-width:0}
+.stage h2 {font-size:clamp(1.4rem,2.12vw,1.8rem);line-height:1.15}
+.stage p {color:var(--muted);font-size:clamp(.94rem,1.26vw,1.1rem);margin:.4rem .5rem 1rem;text-wrap:balance}
+.stage svg {display:block;width:100%;margin-top:auto}
+.stage text {fill:var(--ink);font-size:23px;font-weight:600;letter-spacing:-.55px}
+.stage tspan {fill:var(--muted);font-size:18px;font-weight:400;letter-spacing:-.25px}
+.optics figcaption {position:relative;margin:0 1.389% 0 15%;padding-top:1.5rem;border:2px dashed var(--ochre);border-top:none;border-radius:0 0 1.25rem 1.25rem}
+.optics figcaption::before {content:"";position:absolute;left:-7px;top:-5px;border:6px solid transparent;border-bottom:10px solid var(--ochre);border-top:0}
+.optics span {display:inline-block;position:relative;top:.9rem;padding:0 1rem;background:var(--paper);color:#795322}
+.scope,.stories {display:grid;gap:clamp(2rem,5vw,5rem)}
+.practice .scope {grid-template-columns:repeat(2,minmax(0,1fr));padding:clamp(3rem,6vw,6rem) 0}
+.practice h2:not(.stage h2) {font-size:clamp(2rem,3.6vw,3.5rem);line-height:1.06;text-wrap:balance}
+.scope p,.experience .container>p {color:var(--muted);margin:1rem 0 2rem}
+.scope dl {margin:0}
+.scope dt {border-top:1px solid var(--line);padding-top:1.2rem;font:570 1.32rem/1.25 var(--display-font);letter-spacing:-.02em}
+.scope dd {margin:.48rem 0 1.4rem;max-width:62ch}
+.practice .experience {padding:clamp(3rem,6vw,6rem) 0;background:var(--green);color:var(--paper)}
+.experience .eyebrow {color:#d9eb82}
+.experience .container>p {color:var(--green-2)}
+.stories {grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.6rem,3.2vw,3.5rem)}
+.stories article {display:flex;flex-direction:column;border-top:1px solid #79968b;padding-top:1.5rem}
+.stories h3 {font-size:clamp(1.5rem,2.1vw,2rem)}
+.stories p {margin:1rem 0 1.4rem}
+.stories a {margin-top:auto;color:#d9eb82;align-self:flex-start;font-weight:600}
+.stories a:hover {text-decoration:underline;text-underline-offset:.3em}
+@media(max-width:1050px){
+  .stages {grid-template-columns:1fr;gap:2rem;justify-items:center}
+  .stage {width:min(100%,480px)}
+  .stage h2 {font-size:clamp(1.4rem,5.6vw,1.8rem)}
+  .stage svg {width:100%}
+  .stage .return {display:none}
+  .optics figcaption {margin:1.5rem auto 0;border:none;border-top:2px dashed var(--ochre);border-radius:0;max-width:460px;padding-top:1rem}
+  .optics figcaption::before {left:0;top:-7px;transform:rotate(-90deg)}
+  .optics span {top:0;padding:0}
+  .stories {grid-template-columns:1fr}
+  .stories p {max-width:64ch}
+}
+@media(max-width:790px){
+  .practice .scope {grid-template-columns:1fr}
+  .practice-intro {padding-bottom:2rem}
+  .optics {padding:2rem 0}
+  .practice .eyebrow {letter-spacing:.08em}
+}
+@media(max-width:400px){
+  .stage text {font-size:25px}
+  .stage tspan {font-size:20px}
+}
