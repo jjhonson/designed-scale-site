@@ -32,6 +32,10 @@ The tone should be direct, practical, and grounded in operating experience. Lead
 - Cloudflare manages DNS. The domain also uses Google Workspace for email; website DNS changes should preserve its mail records.
 - Contact is a direct `mailto:` link to `jason@designedscale.com`. There is no contact-form backend or stored visitor data.
 
+## Campaign addresses
+
+`designedscale.com/programs` shows the Venture Creation page without redirecting. It exists so that visits from university outreach are counted separately from other visits to that page. The rule is in `netlify.toml`. The page's canonical URL stays `/venture-creation/`, and the campaign address is left out of the sitemap. Because the page is served at both addresses, its links must work from either: use `../venture-creation/`, not `./`.
+
 ## Integrations and connected sites
 
 Designed Scale links to Jason's personal site for broader context. Long-form writing is published in Ghost at Notes rather than maintained in this codebase. Keep engagement information and case examples here; keep essays and Build Notes at their publishing home.
