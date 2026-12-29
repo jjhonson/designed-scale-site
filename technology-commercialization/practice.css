@@ -1,5 +1,5 @@
 .practice-intro {padding:clamp(3rem,6vw,6rem) 0 3rem}
-.practice h1 {font-size:clamp(2.35rem,5.9vw,5.6rem);max-width:24ch;line-height:1.02;letter-spacing:-.045em;text-wrap:balance}
+.practice h1 {font-size:clamp(2.35rem,5.9vw,5.6rem);max-width:22ch;line-height:1.05;letter-spacing:-.028em;text-wrap:balance}
 .practice h1 em {color:var(--green);font-style:normal}
 .practice-intro p {max-width:67ch;font-size:clamp(1.1rem,1.5vw,1.32rem);margin:1.5rem 0 0}
 .optics {margin:0;text-align:center;color:var(--green);border-block:1px solid var(--line);padding:3rem 0}
@@ -18,7 +18,7 @@
 .practice h2:not(.stage h2) {font-size:clamp(2rem,3.6vw,3.5rem);line-height:1.06;text-wrap:balance}
 .scope p,.experience .container>p {color:var(--muted);margin:1rem 0 2rem}
 .scope dl {margin:0}
-.scope dt {border-top:1px solid var(--line);padding-top:1.2rem;font:570 1.32rem/1.25 var(--display-font);letter-spacing:-.02em}
+.scope dt {border-top:1px solid var(--line);padding-top:1.2rem;font:500 1.32rem/1.25 var(--display-font);letter-spacing:-.02em}
 .scope dd {margin:.48rem 0 1.4rem;max-width:62ch}
 .practice .experience {padding:clamp(3rem,6vw,6rem) 0;background:var(--green);color:var(--paper)}
 .experience .eyebrow {color:#d9eb82}
@@ -36,7 +36,7 @@
 .outcome-head p {color:var(--muted);font-size:1.1rem;margin:1rem 0 2rem}
 .outcome dl {margin:0}
 .outcome dl div {display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem;border-top:1px solid var(--line);padding:1.1rem 0}
-.outcome dt {font:570 1.32rem/1.25 var(--display-font);letter-spacing:-.02em}
+.outcome dt {font:500 1.32rem/1.25 var(--display-font);letter-spacing:-.02em}
 .outcome dd {margin:0;max-width:62ch}
 .practice .scope h2 {margin-bottom:1.5rem}
 .whole {display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem;padding:clamp(3rem,6vw,5rem) 0;border-bottom:1px solid var(--line)}

@@ -1,13 +1,12 @@
 @font-face {
-  font-family: "Bricolage Grotesque";
-  src: url("assets/fonts/bricolage-grotesque-latin.woff") format("woff");
-  font-style: normal;
-  font-weight: 400 650;
+  font-family: "Libre Franklin";
+  src: url("assets/fonts/libre-franklin-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
   font-display: swap;
 }
 
 :root{
-  --display-font:"Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --display-font:"Libre Franklin", ui-sans-serif, system-ui, sans-serif;
   --paper:#F8F8F3;
   --paper-2:#ECE6DA;
   --ink:#192522;
@@ -41,7 +40,7 @@ img,svg{max-width:100%}
 .kicker{
   max-width:760px; font-size:1.17rem; color:var(--muted); line-height:1.6;
 }
-h1,h2,h3{font-family:var(--display-font); font-weight:540; letter-spacing:-.035em; margin:0}
+h1,h2,h3{font-family:var(--display-font); font-weight:500; letter-spacing:-.028em; margin:0}
 h1{font-size:clamp(3.5rem,8vw,7.5rem); line-height:.92}
 h2{font-size:clamp(2.3rem,4.8vw,4.8rem); line-height:1.02}
 h3{font-size:clamp(1.45rem,2.2vw,2rem); line-height:1.12}
@@ -122,7 +121,7 @@ section{padding:104px 0}
 .work-item .work-theme{font-size:.9rem;color:var(--muted);padding-top:4px}
 .pov{background:var(--paper-2)}
 .pov-wrap{display:grid;grid-template-columns:.82fr 1.18fr;gap:80px;align-items:start}
-.pov-quote{font-family:var(--display-font);font-size:clamp(2rem,4vw,3.9rem);line-height:1.05;letter-spacing:-.035em;color:var(--green)}
+.pov-quote{font-family:var(--display-font);font-size:clamp(2rem,4vw,3.9rem);line-height:1.08;letter-spacing:-.028em;color:var(--green)}
 .pov-copy{max-width:600px}
 .pov-copy p{font-size:1.08rem;color:#555B55}
 .pov-list{margin-top:30px;border-top:1px solid var(--line)}
@@ -325,7 +324,7 @@ footer{padding:34px 0 42px}
   gap: clamp(2.5rem, 6vw, 6.5rem);
   padding-block: clamp(3.5rem, 6vw, 6.25rem);
 }
-.intro-copy h1 { max-width: 15ch; font-size: clamp(3.6rem, 6.3vw, 6.1rem); line-height: 1.01; letter-spacing: -.05em; }
+.intro-copy h1 { max-width: 15ch; font-size: clamp(3.6rem, 6.3vw, 6.1rem); line-height: 1.04; letter-spacing: -.028em; }
 .intro-copy h1 em { color: var(--green); font-style: normal; }
 .intro-summary { margin: 1.6rem 0 .8rem; max-width: 48ch; font-size: clamp(1.1rem, 1.45vw, 1.3rem); }
 .intro-experience { max-width: 58ch; color: var(--muted); }
@@ -341,9 +340,9 @@ footer{padding:34px 0 42px}
 .featured-work .eyebrow { margin: 0; color: #394B37; }
 .feature-sketch { display: block; width: 11.5rem; height: auto; margin: 1.1rem 0 1.35rem; }
 .featured-work h2 {
-  font-weight: 570;
+  font-weight: 500;
   font-size: clamp(1.8rem, 2.65vw, 2.75rem);
-  letter-spacing: -.045em;
+  letter-spacing: -.028em;
   line-height: 1.1;
 }
 .featured-work .feature-copy p { color: #394B37; margin: 1rem 0 1.45rem; }
@@ -396,7 +395,7 @@ footer{padding:34px 0 42px}
 .offer h2{font-size:clamp(1.5rem,2.2vw,2rem);line-height:1.15;margin:.5rem 0 .8rem}
 .offer p{margin:0 0 1.2rem}.offer b{margin-top:auto;color:var(--green);font-weight:600}
 .offer:hover b{text-decoration:underline;text-underline-offset:.3em}
-.same{margin:2rem 0}.same div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:.4rem 2rem;border-top:1px solid var(--line);padding:1.1rem 0}.same dt{font:570 1.32rem/1.25 var(--display-font)}.same dd{margin:0;max-width:62ch}
+.same{margin:2rem 0}.same div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:.4rem 2rem;border-top:1px solid var(--line);padding:1.1rem 0}.same dt{font:500 1.32rem/1.25 var(--display-font)}.same dd{margin:0;max-width:62ch}
 .problems>h2{margin-bottom:2rem}.problems{padding-bottom:clamp(3rem,6vw,5rem)}.stories.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .growth-title{font-size:clamp(2rem,3.6vw,3.2rem)}.growth-lead{color:var(--muted);margin:.8rem 0 2rem}
 @media(max-width:1120px){.nav-group{padding:0}.nav-menu{display:block;position:static;width:auto;border:0;background:none;padding:4px 0 0 14px}.nav .nav-menu a{padding:8px 0;border:0}}
