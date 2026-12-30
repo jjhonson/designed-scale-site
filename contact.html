@@ -39,14 +39,22 @@
   <div class="container contact-grid">
     <div>
       <h2 style="font-size:3rem">Keep the first note simple.</h2>
-      <div class="contact-prompt">
-        <p><strong>Company:</strong> what you do and roughly where you are in the journey.</p>
-        <p><strong>What changed:</strong> funding, new market, stalled growth, a leadership gap, a product transition, or something else.</p>
-        <p><strong>What is hard:</strong> the part that is not resolving itself.</p>
-      </div>
+      <form class="contact-form" name="contact" method="POST" action="/message-sent/" data-netlify="true" netlify-honeypot="website-url">
+        <input type="hidden" name="form-name" value="contact">
+        <input type="hidden" name="subject" data-remove-prefix value="Designed Scale contact form (%{submissionId})">
+        <input type="hidden" name="first-page" value="">
+        <input type="hidden" name="came-from" value="">
+        <p hidden><label>Leave this blank <input name="website-url" tabindex="-1" autocomplete="off"></label></p>
+        <div class="field"><label for="contact-name">Name</label><input id="contact-name" name="name" type="text" autocomplete="name" maxlength="120" required></div>
+        <div class="field"><label for="contact-email">Work email</label><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+        <div class="field field-wide"><label for="contact-company">Company or organization <span>(optional)</span></label><input id="contact-company" name="company" type="text" autocomplete="organization" maxlength="160"></div>
+        <div class="field field-wide"><label for="contact-message">What are you working through?</label><textarea id="contact-message" name="message" rows="7" maxlength="5000" required></textarea></div>
+        <div class="field-wide"><button class="btn primary" type="submit">Send</button></div>
+        <p class="small field-wide">This comes straight to my inbox. It also tells me which page you arrived on, and which site sent you, if any.</p>
+      </form>
     </div>
     <div class="contact-card">
-      <div class="eyebrow">Email Jason Jhonson</div>
+      <div class="eyebrow">Or email Jason Jhonson</div>
       <a class="email" href="mailto:jason@designedscale.com">jason@designedscale.com</a>
       <p style="margin-top:22px;color:var(--muted)">Boulder / Denver, Colorado<br>Available for remote work and travel as the engagement requires.</p>
       <p class="small">You can also find me on <a href="https://www.linkedin.com/in/jasonjhonson/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">LinkedIn</a>.</p>

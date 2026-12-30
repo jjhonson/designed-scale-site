@@ -30,7 +30,7 @@ The tone should be direct, practical, and grounded in operating experience. Lead
 - The offering pages live in `venture-creation/`, `technology-commercialization/` and `repeatable-growth/`, and share `technology-commercialization/practice.css`. Other pages use root-level HTML files. `style.css` is the primary stylesheet, `site.js` handles the mobile navigation, and `assets/` holds shared design assets.
 - Source is in this GitHub repository. Netlify deploys the `main` branch with publish directory `.` and serves clean page URLs without `.html`.
 - Cloudflare manages DNS. The domain also uses Google Workspace for email; website DNS changes should preserve its mail records.
-- Contact is a direct `mailto:` link to `jason@designedscale.com`. There is no contact-form backend or stored visitor data.
+- Contact offers a short form and a direct `mailto:` link to `jason@designedscale.com`. Netlify Forms receives the form, stores the messages in the Netlify account and emails them to Jason. It needs form detection and an email notification switched on in Netlify, under Forms. The form also sends the first page the visitor opened and the site that linked to it. `message-sent/` is the confirmation page, and is left out of search.
 
 ## Campaign addresses
 

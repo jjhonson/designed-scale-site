@@ -45,3 +45,42 @@ document.querySelectorAll('.menu-btn').forEach(btn=>{
   beacon.setAttribute('data-cf-beacon', '{"token":"b3d0a5a038f64e6d99b6f5950b8c9e3d"}');
   document.head.appendChild(beacon);
 })();
+
+/*
+ * Contact form: note the first page opened in this tab and the outside site that
+ * linked to it, so a message shows which campaign or page it came from.
+ * Kept in the browser's tab storage, and only sent if the visitor sends the form.
+ */
+(() => {
+  const key = 'designedscale.entry';
+  let entry = null;
+  try {
+    entry = JSON.parse(sessionStorage.getItem(key));
+  } catch {
+    // Storage may be unavailable; fall back to this page and its referrer.
+  }
+
+  if (!entry) {
+    let from = null;
+    try {
+      from = new URL(document.referrer);
+    } catch {
+      // No referrer: the address was typed, or came from an email or app.
+    }
+    const internal = from && from.origin === location.origin;
+    entry = {
+      page: internal ? from.pathname : location.pathname,
+      site: from && !internal ? from.hostname : 'Not known'
+    };
+    try {
+      sessionStorage.setItem(key, JSON.stringify(entry));
+    } catch {
+      // Not saved; the form still sends.
+    }
+  }
+
+  const form = document.querySelector('.contact-form');
+  if (!form) return;
+  form.elements['first-page'].value = entry.page;
+  form.elements['came-from'].value = entry.site;
+})();
