@@ -67,10 +67,11 @@
   .stage tspan {font-size:20px}
 }
 
-/* Fractional leadership: the work passes from Designed Scale to the client's team */
-.fractional h1 {font-size:clamp(2.35rem,4.9vw,4.7rem);max-width:24ch}
-.fractional .experience h2 {margin-bottom:2.2rem}
-.fractional .stories p {margin-bottom:0}
+/* Service pages (fractional leadership, something new, product marketing, modern go-to-market).
+   The band shows the work passing from Designed Scale to the client's team. */
+.service h1 {font-size:clamp(2.35rem,4.9vw,4.7rem);max-width:24ch}
+.service .experience h2 {margin-bottom:2.2rem}
+.service .stories p {margin-bottom:0}
 .handover {padding:clamp(3rem,6vw,6rem) 0}
 .handover-lead {color:var(--muted);font-size:1.1rem;margin:1rem 0 1.8rem}
 .handover-key {display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;margin:0 0 1rem;font-weight:600;font-size:.95rem}
@@ -88,7 +89,30 @@
 .questions {padding-top:0}
 .questions .outcome-head {border-top:0}
 .questions a {color:var(--green);text-decoration:underline;text-underline-offset:.2em}
+.handover-steps.three {grid-template-columns:repeat(3,minmax(0,1fr))}
+.experience + .fits {padding-top:clamp(3rem,6vw,6rem)}
+.experience + .fits .outcome-head {border-top:0;padding-top:0}
+.fits + .handover {padding-top:0}
+.possible {padding:clamp(1rem,2vw,2rem) 0 clamp(3rem,6vw,5rem)}
+.possible-text {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(1.6rem,3.2vw,3.5rem);margin:1.5rem 0 2.5rem}
+.possible-text p {margin:0 0 1rem;max-width:62ch}
+.split-row {display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,4fr);border-top:1px solid var(--line)}
+.split-row>* {margin:0;padding:1.2rem 1.4rem}
+.split-row>:first-child {padding-left:0}
+.split-row>:nth-child(2) {background:var(--green);color:var(--paper)}
+.split-row>:nth-child(3) {background:#d9eb82}
+.split-row h3 {font-size:1.32rem;line-height:1.25}
+.split-head {border-top:0;font-weight:600}
+.sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:790px){
+  .possible-text {grid-template-columns:1fr}
+  .split-head {display:none}
+  .split-row {grid-template-columns:1fr;border-top:0;margin-bottom:1.6rem}
+  .split-row>:first-child {padding:0 0 .7rem}
+  .split-row>p {padding:.9rem 1.1rem}
+  .split-row>p::before {display:block;font-size:.85rem;font-weight:600;content:"AI agents"}
+  .split-row>p:nth-child(3)::before {content:"Your people"}
+  .handover-steps.three {grid-template-columns:1fr}
   .handover-steps {grid-template-columns:1fr}
   .handover-steps li {display:grid;grid-template-columns:64px minmax(0,1fr)}
   .share {height:100%}
