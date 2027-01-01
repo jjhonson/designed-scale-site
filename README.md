@@ -20,14 +20,14 @@ The sites should reinforce one another without repeating the same content.
 
 ## Site content
 
-This is a ten-page site: **Home**, **What We Do** (the overview of the offerings, at `what-i-do.html`), its three offering pages, **Venture Creation**, **Technology Commercialization** and **Repeatable Growth**, then **Ways to Work Together**, **Fractional Leadership** (at `fractional-leadership/`, linked from Ways to Work Together and not in the menu), **Selected Work**, **About**, and **Contact**. It describes the problems Jason works on, the types of engagements available (projects, fractional or interim leadership, and advisory), relevant experience, and a direct way to get in touch.
+This is a thirteen-page site: **Home**, **What We Do** (the overview of the offerings, at `what-i-do.html`), its three offering pages, **Venture Creation**, **Technology Commercialization** and **Repeatable Growth**, then **Ways to Work Together**, four engagement pages linked from Ways to Work Together and not in the menu, **Fractional Leadership** (`fractional-leadership/`), **Something New** (`something-new/`), **Product Marketing** (`product-marketing/`) and **Modern Go-to-Market** (`modern-go-to-market/`), **Selected Work**, **About**, and **Contact**. It describes the problems Jason works on, the types of engagements available (projects, fractional or interim leadership, and advisory), relevant experience, and a direct way to get in touch.
 
 The tone should be direct, practical, and grounded in operating experience. Lead with the business problem and the judgment required to solve it, not a list of fashionable services.
 
 ## Stack and deployment
 
 - Static **HTML, CSS, and JavaScript**. No framework, package manager, database, or build command is required.
-- The offering pages live in `venture-creation/`, `technology-commercialization/` and `repeatable-growth/`. They and `fractional-leadership/` share `technology-commercialization/practice.css`. Other pages use root-level HTML files. `style.css` is the primary stylesheet, `site.js` handles the mobile navigation, and `assets/` holds shared design assets.
+- The offering pages live in `venture-creation/`, `technology-commercialization/` and `repeatable-growth/`. They and the four engagement pages share `technology-commercialization/practice.css`. Other pages use root-level HTML files. `style.css` is the primary stylesheet, `site.js` handles the mobile navigation, and `assets/` holds shared design assets.
 - Source is in this GitHub repository. Netlify deploys the `main` branch with publish directory `.` and serves clean page URLs without `.html`.
 - Cloudflare manages DNS. The domain also uses Google Workspace for email; website DNS changes should preserve its mail records.
 - Contact offers a short form and a direct `mailto:` link to `jason@designedscale.com`. Netlify Forms receives the form, stores the messages in the Netlify account and emails them to Jason. It needs form detection and an email notification switched on in Netlify, under Forms. The form also sends the first page the visitor opened and the site that linked to it. `message-sent/` is the confirmation page, and is left out of search.
@@ -48,4 +48,4 @@ Avoid committing credentials or disturbing Google Workspace DNS records. [README
 
 ## Search visibility
 
-All ten public pages are eligible for crawling, with canonical URLs, a permissive `robots.txt`, and a ten-page `sitemap.xml`. The `designedscale.com` Domain property is verified in Google Search Console under `jason@designedscale.com`; the sitemap was submitted successfully and Google discovered six URLs on November 6, 2026. Discovery does not guarantee indexing.
+All thirteen public pages are eligible for crawling, with canonical URLs, a permissive `robots.txt`, and a thirteen-page `sitemap.xml`. The `designedscale.com` Domain property is verified in Google Search Console under `jason@designedscale.com`; the sitemap was submitted successfully and Google discovered six URLs on November 6, 2026. Discovery does not guarantee indexing.
