@@ -66,3 +66,33 @@
   .stage text {font-size:25px}
   .stage tspan {font-size:20px}
 }
+
+/* Fractional leadership: the work passes from Designed Scale to the client's team */
+.fractional h1 {font-size:clamp(2.35rem,4.9vw,4.7rem);max-width:24ch}
+.fractional .experience h2 {margin-bottom:2.2rem}
+.fractional .stories p {margin-bottom:0}
+.handover {padding:clamp(3rem,6vw,6rem) 0}
+.handover-lead {color:var(--muted);font-size:1.1rem;margin:1rem 0 1.8rem}
+.handover-key {display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;margin:0 0 1rem;font-weight:600;font-size:.95rem}
+.handover-key span::before {content:"";display:inline-block;width:.85rem;height:.85rem;margin-right:.55rem;vertical-align:-.08em;background:var(--green)}
+.handover-key .key-yours::before {background:#d9eb82}
+.handover-steps {list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.share {height:150px;background:#d9eb82}
+.share::before {content:"";display:block;height:100%;background:var(--green);clip-path:polygon(0 0,100% 0,100% var(--to),0 var(--from))}
+.step {border-left:1px solid var(--line);padding:1.3rem 1.4rem 0 1.1rem;height:calc(100% - 150px)}
+.step h3 {font-size:1.32rem;line-height:1.25}
+.step p {margin:.6rem 0 0}
+.keeps {border-top:1px solid var(--line)}
+.keeps ul {margin:0 0 1.4rem;padding:0;list-style:none;max-width:64ch}
+.keeps li {border-top:1px solid var(--line);padding:.75rem 0}
+.questions {padding-top:0}
+.questions .outcome-head {border-top:0}
+.questions a {color:var(--green);text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:790px){
+  .handover-steps {grid-template-columns:1fr}
+  .handover-steps li {display:grid;grid-template-columns:64px minmax(0,1fr)}
+  .share {height:100%}
+  .handover-steps li:not(:last-child) .share::before {height:calc(100% + 1px)}
+  .share::before {clip-path:polygon(0 0,var(--from) 0,var(--to) 100%,0 100%)}
+  .step {border-left:0;height:auto;padding:0 0 1.8rem 1.2rem}
+}
